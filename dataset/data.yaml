@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'dot']
+
+roboflow:
+  workspace: dogs-lkgk6
+  project: ocr_nubmers_for_water_meters-zr70x
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dogs-lkgk6/ocr_nubmers_for_water_meters-zr70x/dataset/2
